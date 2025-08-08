@@ -1,3 +1,3 @@
-def insetar_numeros(lista_numeros, numero):
+def insertar_numeros(lista_numeros, numero):
     lista_numeros.append(numero)
     return 
